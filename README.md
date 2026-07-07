@@ -12,14 +12,27 @@ A collection of Java exercises, practice solutions, and mini-projects completed 
 
 ```
 Wipro/
-└── Milestone-1/
-    └── 01_Java Fundamentals/
-        ├── Topics to learn/
-        │   ├── Language Basics/        # Core Java syntax & fundamentals (3 solutions)
-        │   ├── Flow Control Statements/ # if-else, loops, switch (17 solutions)
-        │   └── Arrays/                 # Array operations & manipulations (14 solutions)
-        └── Mini - Project/
-            └── Project.java            # Employee Management System
+└── Milestone_1/
+    ├── 01_Java Fundamentals/
+    │   ├── Topics to learn/
+    │   │   ├── Language Basics/              # Core Java syntax & fundamentals (3 solutions)
+    │   │   ├── Flow Control Statements/      # if-else, loops, switch (17 solutions)
+    │   │   └── Arrays/                       # Array operations & manipulations (14 solutions)
+    │   └── Mini - Project/
+    │       └── Project.java                  # Employee Management System
+    └── 03_OOPS_Inheritance/
+        ├── Assignments/
+        │   ├── Classes and Objects/          # OOP basics: classes, constructors (2 solutions)
+        │   ├── Encapsulation_Abstraction/    # Encapsulation & abstraction (Author, Book, Solution1)
+        │   ├── Inheritance/                  # Inheritance hierarchy (Person → Employee) (4 files)
+        │   ├── Polymorphism/                 # Method overloading & overriding (2 solutions)
+        │   ├── String StringBuffer/          # String & StringBuffer operations (10 solutions)
+        │   ├── StringJoiner class/           # StringJoiner utility class (2 solutions)
+        │   └── Optional class/               # Java Optional API (3 solutions)
+        └── Mini Project/
+            ├── Video.java                    # Video entity class
+            ├── VideoStore.java               # Store logic & inventory management
+            └── VideoLauncher.java            # CLI launcher / main entry point
 ```
 
 ---
@@ -38,7 +51,7 @@ Wipro/
 
 ### 🏆 Mini Project — Employee Management System
 
-**File:** `Milestone-1/01_Java Fundamentals/Mini - Project/Project.java`
+**File:** `Milestone_1/01_Java Fundamentals/Mini - Project/Project.java`
 
 A command-line Java application that retrieves and displays employee information based on an **Employee ID** passed as a command-line argument.
 
@@ -75,6 +88,63 @@ Emp No.    Emp Name        Department      Designation     Salary
 
 ---
 
+## 🗂️ Milestone 1 — OOPS & Inheritance
+
+### 📌 Topics Covered
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| Classes and Objects | `Solution1.java` – `Solution2.java` | Class design, constructors, object instantiation |
+| Encapsulation & Abstraction | `Author.java`, `Book.java`, `Solution1.java` | Getters/setters, access modifiers, abstract classes |
+| Inheritance | `Person.java`, `Employee.java`, `Solution1.java`, `TestEmployee.java` | Single & multilevel inheritance, `super` keyword |
+| Polymorphism | `Solution1.java` – `Solution2.java` | Method overloading & runtime polymorphism |
+| String & StringBuffer | `Solution1.java` – `Solution10.java` | String manipulation, StringBuilder, StringBuffer |
+| StringJoiner Class | `Solution1.java` – `Solution2.java` | Delimiter-based string joining with `StringJoiner` |
+| Optional Class | `solution1.java` – `solution3.java` | Null-safe value handling with `Optional<T>` |
+
+---
+
+### 🏆 Mini Project — Video Store Management System
+
+**Files:** `Milestone_1/03_OOPS_Inheritance/Mini Project/`
+
+A command-line Video Store application built using OOP principles — demonstrating classes, encapsulation, and object composition.
+
+#### Features
+- 📼 Add videos to the store inventory
+- 📤 Check out a video by name
+- 📥 Return a checked-out video
+- ⭐ Rate a video (1–5 stars)
+- 📋 List all videos with their availability and ratings
+
+#### How to Run
+```bash
+# Navigate to the Mini Project folder
+cd "Milestone_1/03_OOPS_Inheritance/Mini Project"
+
+# Compile all files
+javac Video.java VideoStore.java VideoLauncher.java
+
+# Run
+java VideoLauncher
+```
+
+#### Sample Menu
+```
+MAIN MENU
+===================================
+1. Add Video
+2. Check Out Video
+3. Return Video
+4. Receive Rating
+5. List Inventory
+6. Exit
+===================================
+Enter your choice (1..6):
+```
+
+---
+
 ## 🛠️ Prerequisites
 
 - **Java JDK 17+** (uses switch expressions with arrow syntax)
@@ -92,7 +162,7 @@ Emp No.    Emp Name        Department      Designation     Salary
 
 2. **Navigate to any topic folder**
    ```bash
-   cd "Milestone-1/01_Java Fundamentals/Topics to learn/Arrays"
+   cd "Milestone_1/01_Java Fundamentals/Topics to learn/Arrays"
    ```
 
 3. **Compile and run any solution**
@@ -110,6 +180,16 @@ Emp No.    Emp Name        Department      Designation     Salary
   - [x] Flow Control Statements
   - [x] Arrays
   - [x] Mini Project — Employee Management System
+- [x] **Milestone 1 — OOPS & Inheritance**
+  - [x] Classes and Objects
+  - [x] Encapsulation & Abstraction
+  - [x] Inheritance
+  - [x] Polymorphism
+  - [x] String & StringBuffer
+  - [x] StringJoiner Class
+  - [x] Optional Class
+  - [x] Mini Project — Video Store Management System
+- [ ] **Milestone 1 — More...(Coming Soon)**
 - [ ] Milestone 2 *(Coming Soon)*
 - [ ] Milestone 3 *(Coming Soon)*
 
