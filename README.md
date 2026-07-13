@@ -20,19 +20,58 @@ Wipro/
     │   │   └── Arrays/                       # Array operations & manipulations (14 solutions)
     │   └── Mini - Project/
     │       └── Project.java                  # Employee Management System
-    └── 03_OOPS_Inheritance/
-        ├── Assignments/
-        │   ├── Classes and Objects/          # OOP basics: classes, constructors (2 solutions)
-        │   ├── Encapsulation_Abstraction/    # Encapsulation & abstraction (Author, Book, Solution1)
-        │   ├── Inheritance/                  # Inheritance hierarchy (Person → Employee) (4 files)
-        │   ├── Polymorphism/                 # Method overloading & overriding (2 solutions)
-        │   ├── String StringBuffer/          # String & StringBuffer operations (10 solutions)
-        │   ├── StringJoiner class/           # StringJoiner utility class (2 solutions)
-        │   └── Optional class/               # Java Optional API (3 solutions)
+    ├── 03_OOPS_Inheritance/
+    │   ├── Assignments/
+    │   │   ├── Classes and Objects/          # OOP basics: classes, constructors (2 solutions)
+    │   │   ├── Encapsulation_Abstraction/    # Encapsulation & abstraction (Author, Book, Solution1)
+    │   │   ├── Inheritance/                  # Inheritance hierarchy (Person → Employee) (4 files)
+    │   │   ├── Polymorphism/                 # Method overloading & overriding (2 solutions)
+    │   │   ├── String StringBuffer/          # String & StringBuffer operations (10 solutions)
+    │   │   ├── StringJoiner class/           # StringJoiner utility class (2 solutions)
+    │   │   └── Optional class/               # Java Optional API (3 solutions)
+    │   └── Mini Project/
+    │       ├── Video.java                    # Video entity class
+    │       ├── VideoStore.java               # Store logic & inventory management
+    │       └── VideoLauncher.java            # CLI launcher / main entry point
+    ├── 05_Abstraction_Packages_Exception Handling/
+    │   ├── Topics to learn/
+    │   │   ├── Abstract Classes/             # Abstract class design (1 solution)
+    │   │   ├── interfaces/                   # Interface implementation with packages (4 solutions)
+    │   │   ├── Interfaces-new features/      # Default & static interface methods (2 solutions)
+    │   │   ├── packages/                     # Java package structure (4 solutions)
+    │   │   └── Exception Handling/           # try-catch, custom exceptions (5 solutions)
+    │   └── Mini Project/
+    │       └── src/com/mile1/               # Student management with packages & exceptions
+    │           ├── bean/Student.java
+    │           ├── service/
+    │           ├── exception/
+    │           └── main/StudentMain.java
+    ├── 06_Wrapper Classes/
+    │   └── Topics to learn/
+    │       └── Solution1.java – Solution4.java  # Autoboxing, unboxing, parsing (4 solutions)
+    ├── 07_IO Streams/
+    │   ├── Topics to learn/
+    │   │   ├── IO Operations/                # File read/write with streams (3 solutions)
+    │   │   └── Object Serialization/         # Object serialization & deserialization (1 solution)
+    │   └── Mini Project/
+    │       └── EmployeeManagementSystem.java # File-based employee CRUD
+    └── 08_Collection/
+        ├── Topics to learn/
+        │   ├── List/                         # ArrayList operations (7 solutions)
+        │   ├── Set/                          # HashSet, TreeSet (4 solutions)
+        │   ├── Map/                          # HashMap, TreeMap (6 solutions)
+        │   ├── Lambda Expressions/           # Lambda syntax & usage (4 solutions)
+        │   ├── Functional Interface/         # Predicate, Function, Consumer (8 solutions)
+        │   ├── Method Reference/             # Static & instance method refs (3 solutions)
+        │   ├── Stream API/                   # filter, map, reduce, collect (3 solutions)
+        │   └── Date Time API/               # LocalDate, LocalTime, Period (6 solutions)
         └── Mini Project/
-            ├── Video.java                    # Video entity class
-            ├── VideoStore.java               # Store logic & inventory management
-            └── VideoLauncher.java            # CLI launcher / main entry point
+            ├── Collect_Unique_Symbols_From_Set_of_Cards.java
+            ├── Collect_and_Group_Cards.java
+            ├── Manage_Employee_Details.java
+            ├── Set_of_Boxes.java
+            ├── String_Operations.java
+            └── String_Operations_With_ArrayList.java
 ```
 
 ---
@@ -73,10 +112,7 @@ A command-line Java application that retrieves and displays employee information
 
 #### How to Run
 ```bash
-# Compile
 javac Project.java
-
-# Run with Employee ID
 java Project 1001
 ```
 
@@ -119,13 +155,8 @@ A command-line Video Store application built using OOP principles — demonstrat
 
 #### How to Run
 ```bash
-# Navigate to the Mini Project folder
 cd "Milestone_1/03_OOPS_Inheritance/Mini Project"
-
-# Compile all files
 javac Video.java VideoStore.java VideoLauncher.java
-
-# Run
 java VideoLauncher
 ```
 
@@ -145,9 +176,128 @@ Enter your choice (1..6):
 
 ---
 
+## 🗂️ Milestone 1 — Abstraction, Packages & Exception Handling
+
+### 📌 Topics Covered
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| Abstract Classes | `TestCompartment.java` | Abstract class & concrete subclass design |
+| Interfaces | `live/`, `music/` packages | Interface implementation across packages |
+| Interfaces — New Features | `Solution1.java` – `Solution2.java` | Default & static interface methods (Java 8+) |
+| Packages | `solution1/` – `solution4/` | Organizing code using Java packages |
+| Exception Handling | `Solution1.java` – `Solution5.java` | try-catch-finally, custom exceptions, multi-catch |
+
+---
+
+### 🏆 Mini Project — Student Management System
+
+**Files:** `Milestone_1/05_Abstraction_Packages _Exception Handling/Mini Project/src/com/mile1/`
+
+A structured Java application demonstrating **package architecture**, **custom exceptions**, and **service-layer design**.
+
+#### Package Structure
+```
+com.mile1
+├── bean/       → Student.java (POJO / entity)
+├── service/    → Business logic layer
+├── exception/  → Custom exception classes
+└── main/       → StudentMain.java (entry point)
+```
+
+#### Features
+- 🎓 Student entity with encapsulated fields
+- 🔒 Custom exceptions for validation
+- 📦 Proper Java package organization
+- 🧩 Separation of concerns (bean / service / exception / main)
+
+#### How to Run
+```bash
+cd "Milestone_1/05_Abstraction_Packages _Exception Handling/Mini Project"
+javac -sourcepath src -d out src/com/mile1/main/StudentMain.java
+java -cp out com.mile1.main.StudentMain
+```
+
+---
+
+## 🗂️ Milestone 1 — Wrapper Classes
+
+### 📌 Topics Covered
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| Wrapper Classes | `Solution1.java` – `Solution4.java` | Autoboxing, unboxing, `Integer`/`Double` parsing, `Character` utilities |
+
+---
+
+## 🗂️ Milestone 1 — IO Streams
+
+### 📌 Topics Covered
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| IO Operations | `Solution1.java` – `Solution3.java` | File read/write using `FileReader`, `FileWriter`, `BufferedReader` |
+| Object Serialization | `Solution1.java` | Serializing & deserializing objects with `ObjectOutputStream` |
+
+---
+
+### 🏆 Mini Project — Employee Management System (File-Based)
+
+**File:** `Milestone_1/07_IO Streams/Mini Project/EmployeeManagementSystem.java`
+
+A file-based employee management system using Java IO Streams for persistent data storage.
+
+#### Features
+- 💾 Persist employee records to a file
+- 📖 Read and display employee data from file
+- 🔄 Object serialization for saving/loading employee objects
+
+#### How to Run
+```bash
+cd "Milestone_1/07_IO Streams/Mini Project"
+javac EmployeeManagementSystem.java
+java EmployeeManagementSystem
+```
+
+---
+
+## 🗂️ Milestone 1 — Collections, Lambdas & Stream API
+
+### 📌 Topics Covered
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| List | `Solution1.java` – `Solution7.java` | `ArrayList`, `LinkedList`, sorting, iterating |
+| Set | `Solution1.java` – `Solution4.java` | `HashSet`, `TreeSet`, uniqueness, set operations |
+| Map | `Solution1.java` – `Solution6.java` | `HashMap`, `TreeMap`, key-value operations |
+| Lambda Expressions | `solution1.java` – `solution4.java` | Lambda syntax, `Comparator`, inline logic |
+| Functional Interface | `solution1.java` – `solution8.java` | `Predicate`, `Function`, `Consumer`, `Supplier` |
+| Method Reference | `solution1.java` – `solution3.java` | Static, instance & constructor method references |
+| Stream API | `solution1.java` – `solution3.java` | `filter`, `map`, `reduce`, `collect`, `sorted` |
+| Date & Time API | `solution1.java` – `solution6.java` | `LocalDate`, `LocalTime`, `LocalDateTime`, `Period`, `Duration` |
+
+---
+
+### 🏆 Mini Projects — Collections Showcase
+
+**Files:** `Milestone_1/08_Collection/Mini Project/`
+
+A set of mini-programs demonstrating real-world use of Collections, Streams, and Lambdas.
+
+| File | Description |
+|------|-------------|
+| `Collect_Unique_Symbols_From_Set_of_Cards.java` | Extract unique symbols from a card deck using `Set` |
+| `Collect_and_Group_Cards.java` | Group cards by suit using `Map` and `Collectors.groupingBy` |
+| `Manage_Employee_Details.java` | Filter & sort employees using Stream API |
+| `Set_of_Boxes.java` | Manage a collection of boxes with custom sorting |
+| `String_Operations.java` | String transformations using Stream API |
+| `String_Operations_With_ArrayList.java` | ArrayList-based string processing with lambdas |
+
+---
+
 ## 🛠️ Prerequisites
 
-- **Java JDK 17+** (uses switch expressions with arrow syntax)
+- **Java JDK 17+** (uses switch expressions with arrow syntax, records, text blocks)
 - Any IDE (IntelliJ IDEA, Eclipse, VS Code) or terminal
 
 ---
@@ -189,7 +339,29 @@ Enter your choice (1..6):
   - [x] StringJoiner Class
   - [x] Optional Class
   - [x] Mini Project — Video Store Management System
-- [ ] **Milestone 1 — More...(Coming Soon)**
+- [x] **Milestone 1 — Abstraction, Packages & Exception Handling**
+  - [x] Abstract Classes
+  - [x] Interfaces
+  - [x] Interfaces — New Features
+  - [x] Packages
+  - [x] Exception Handling
+  - [x] Mini Project — Student Management System
+- [x] **Milestone 1 — Wrapper Classes**
+  - [x] Autoboxing, Unboxing & Parsing (4 solutions)
+- [x] **Milestone 1 — IO Streams**
+  - [x] IO Operations
+  - [x] Object Serialization
+  - [x] Mini Project — Employee Management System (File-Based)
+- [x] **Milestone 1 — Collections, Lambdas & Stream API**
+  - [x] List
+  - [x] Set
+  - [x] Map
+  - [x] Lambda Expressions
+  - [x] Functional Interface
+  - [x] Method Reference
+  - [x] Stream API
+  - [x] Date & Time API
+  - [x] Mini Projects — Collections Showcase
 - [ ] Milestone 2 *(Coming Soon)*
 - [ ] Milestone 3 *(Coming Soon)*
 
