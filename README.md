@@ -3,6 +3,8 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Wipro](https://img.shields.io/badge/Wipro-Training-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge)
+![JUnit](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![MySQL](https://img.shields.io/badge/Oracle-SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 A collection of Java exercises, practice solutions, and mini-projects completed as part of the **Wipro JFD (Java Full Stack Developer) Talent Next Program** training.
 
@@ -12,66 +14,99 @@ A collection of Java exercises, practice solutions, and mini-projects completed 
 
 ```
 Wipro/
-└── Milestone_1/
-    ├── 01_Java Fundamentals/
+├── Milestone_1/
+│   ├── 01_Java Fundamentals/
+│   │   ├── Topics to learn/
+│   │   │   ├── Language Basics/              # Core Java syntax & fundamentals (3 solutions)
+│   │   │   ├── Flow Control Statements/      # if-else, loops, switch (17 solutions)
+│   │   │   └── Arrays/                       # Array operations & manipulations (14 solutions)
+│   │   └── Mini - Project/
+│   │       └── Project.java                  # Employee Management System
+│   ├── 03_OOPS_Inheritance/
+│   │   ├── Assignments/
+│   │   │   ├── Classes and Objects/          # OOP basics: classes, constructors (2 solutions)
+│   │   │   ├── Encapsulation_Abstraction/    # Encapsulation & abstraction (Author, Book, Solution1)
+│   │   │   ├── Inheritance/                  # Inheritance hierarchy (Person → Employee) (4 files)
+│   │   │   ├── Polymorphism/                 # Method overloading & overriding (2 solutions)
+│   │   │   ├── String StringBuffer/          # String & StringBuffer operations (10 solutions)
+│   │   │   ├── StringJoiner class/           # StringJoiner utility class (2 solutions)
+│   │   │   └── Optional class/               # Java Optional API (3 solutions)
+│   │   └── Mini Project/
+│   │       ├── Video.java                    # Video entity class
+│   │       ├── VideoStore.java               # Store logic & inventory management
+│   │       └── VideoLauncher.java            # CLI launcher / main entry point
+│   ├── 05_Abstraction_Packages_Exception Handling/
+│   │   ├── Topics to learn/
+│   │   │   ├── Abstract Classes/             # Abstract class design (1 solution)
+│   │   │   ├── interfaces/                   # Interface implementation with packages (4 solutions)
+│   │   │   ├── Interfaces-new features/      # Default & static interface methods (2 solutions)
+│   │   │   ├── packages/                     # Java package structure (4 solutions)
+│   │   │   └── Exception Handling/           # try-catch, custom exceptions (5 solutions)
+│   │   └── Mini Project/
+│   │       └── src/com/mile1/               # Student management with packages & exceptions
+│   │           ├── bean/Student.java
+│   │           ├── service/
+│   │           ├── exception/
+│   │           └── main/StudentMain.java
+│   ├── 06_Wrapper Classes/
+│   │   └── Topics to learn/
+│   │       └── Solution1.java – Solution4.java  # Autoboxing, unboxing, parsing (4 solutions)
+│   ├── 07_IO Streams/
+│   │   ├── Topics to learn/
+│   │   │   ├── IO Operations/                # File read/write with streams (3 solutions)
+│   │   │   └── Object Serialization/         # Object serialization & deserialization (1 solution)
+│   │   └── Mini Project/
+│   │       └── EmployeeManagementSystem.java # File-based employee CRUD
+│   └── 08_Collection/
+│       ├── Topics to learn/
+│       │   ├── List/                         # ArrayList operations (7 solutions)
+│       │   ├── Set/                          # HashSet, TreeSet (4 solutions)
+│       │   ├── Map/                          # HashMap, TreeMap (6 solutions)
+│       │   ├── Lambda Expressions/           # Lambda syntax & usage (4 solutions)
+│       │   ├── Functional Interface/         # Predicate, Function, Consumer (8 solutions)
+│       │   ├── Method Reference/             # Static & instance method refs (3 solutions)
+│       │   ├── Stream API/                   # filter, map, reduce, collect (3 solutions)
+│       │   └── Date Time API/               # LocalDate, LocalTime, Period (6 solutions)
+│       └── Mini Project/
+│           ├── Collect_Unique_Symbols_From_Set_of_Cards.java
+│           ├── Collect_and_Group_Cards.java
+│           ├── Manage_Employee_Details.java
+│           ├── Set_of_Boxes.java
+│           ├── String_Operations.java
+│           └── String_Operations_With_ArrayList.java
+└── Milestone_2/
+    ├── 01_JUnit/
     │   ├── Topics to learn/
-    │   │   ├── Language Basics/              # Core Java syntax & fundamentals (3 solutions)
-    │   │   ├── Flow Control Statements/      # if-else, loops, switch (17 solutions)
-    │   │   └── Arrays/                       # Array operations & manipulations (14 solutions)
+    │   │   ├── Assert methods and annotations/ # Assert methods & JUnit annotations (Maven project)
+    │   │   ├── Junit with Eclipse/             # JUnit setup with Eclipse (Maven project)
+    │   │   └── Test Suite/                     # Test suites & grouped test execution (Maven project)
     │   └── Mini - Project/
-    │       └── Project.java                  # Employee Management System
-    ├── 03_OOPS_Inheritance/
-    │   ├── Assignments/
-    │   │   ├── Classes and Objects/          # OOP basics: classes, constructors (2 solutions)
-    │   │   ├── Encapsulation_Abstraction/    # Encapsulation & abstraction (Author, Book, Solution1)
-    │   │   ├── Inheritance/                  # Inheritance hierarchy (Person → Employee) (4 files)
-    │   │   ├── Polymorphism/                 # Method overloading & overriding (2 solutions)
-    │   │   ├── String StringBuffer/          # String & StringBuffer operations (10 solutions)
-    │   │   ├── StringJoiner class/           # StringJoiner utility class (2 solutions)
-    │   │   └── Optional class/               # Java Optional API (3 solutions)
-    │   └── Mini Project/
-    │       ├── Video.java                    # Video entity class
-    │       ├── VideoStore.java               # Store logic & inventory management
-    │       └── VideoLauncher.java            # CLI launcher / main entry point
-    ├── 05_Abstraction_Packages_Exception Handling/
+    │       └── src/                            # Student Grade Calculator with JUnit tests
+    │           ├── main/.../model/             # Student.java, GradeCalculator.java
+    │           ├── main/.../exception/         # Custom exceptions (NullMarks, NullName, NullStudent)
+    │           └── test/.../test/              # StudentGradeTest.java
+    ├── 02_Multithreading I II/
     │   ├── Topics to learn/
-    │   │   ├── Abstract Classes/             # Abstract class design (1 solution)
-    │   │   ├── interfaces/                   # Interface implementation with packages (4 solutions)
-    │   │   ├── Interfaces-new features/      # Default & static interface methods (2 solutions)
-    │   │   ├── packages/                     # Java package structure (4 solutions)
-    │   │   └── Exception Handling/           # try-catch, custom exceptions (5 solutions)
+    │   │   ├── Thread Creation/                # Thread creation via Thread class (2 solutions)
+    │   │   └── Thread Control And Priorites/   # Thread priorities, sleep, join (3 solutions)
     │   └── Mini Project/
-    │       └── src/com/mile1/               # Student management with packages & exceptions
-    │           ├── bean/Student.java
-    │           ├── service/
-    │           ├── exception/
-    │           └── main/StudentMain.java
-    ├── 06_Wrapper Classes/
-    │   └── Topics to learn/
-    │       └── Solution1.java – Solution4.java  # Autoboxing, unboxing, parsing (4 solutions)
-    ├── 07_IO Streams/
-    │   ├── Topics to learn/
-    │   │   ├── IO Operations/                # File read/write with streams (3 solutions)
-    │   │   └── Object Serialization/         # Object serialization & deserialization (1 solution)
-    │   └── Mini Project/
-    │       └── EmployeeManagementSystem.java # File-based employee CRUD
-    └── 08_Collection/
+    │       └── HareTortoiseRace.java           # Hare & Tortoise race simulation with threads
+    └── 03_RDBMS  SQL  JDBC/
         ├── Topics to learn/
-        │   ├── List/                         # ArrayList operations (7 solutions)
-        │   ├── Set/                          # HashSet, TreeSet (4 solutions)
-        │   ├── Map/                          # HashMap, TreeMap (6 solutions)
-        │   ├── Lambda Expressions/           # Lambda syntax & usage (4 solutions)
-        │   ├── Functional Interface/         # Predicate, Function, Consumer (8 solutions)
-        │   ├── Method Reference/             # Static & instance method refs (3 solutions)
-        │   ├── Stream API/                   # filter, map, reduce, collect (3 solutions)
-        │   └── Date Time API/               # LocalDate, LocalTime, Period (6 solutions)
-        └── Mini Project/
-            ├── Collect_Unique_Symbols_From_Set_of_Cards.java
-            ├── Collect_and_Group_Cards.java
-            ├── Manage_Employee_Details.java
-            ├── Set_of_Boxes.java
-            ├── String_Operations.java
-            └── String_Operations_With_ArrayList.java
+        │   ├── DDL/                            # CREATE, ALTER, DROP statements (3 scripts)
+        │   ├── DML/                            # INSERT, UPDATE, DELETE operations (9 scripts)
+        │   ├── Select Statement/               # SELECT queries & projections (4 scripts)
+        │   ├── Restricting and Sorting Data/   # WHERE, ORDER BY, BETWEEN, LIKE (14 scripts)
+        │   ├── Establishing Connection/        # JDBC connection setup (2 solutions)
+        │   ├── Executing Query & Processing Results/  # Statement & ResultSet (2 solutions)
+        │   ├── Using PreparedStatement & MetaData objects/  # PreparedStatement & metadata (5 solutions)
+        │   └── Using CallableStatement and Transactions/    # Stored procedures & transactions (2 files)
+        └── Mini project/
+            ├── sql/create_table.sql            # UserDetails table DDL + seed data
+            └── src/com/wipro/jdbc/            # JDBC CRUD operations (11 scenarios)
+                ├── DBConnection.java          # Connection utility
+                ├── UserBean.java              # POJO entity
+                └── Scenario1.java – Scenario11.java  # Query, update, insert operations
 ```
 
 ---
@@ -295,9 +330,168 @@ A set of mini-programs demonstrating real-world use of Collections, Streams, and
 
 ---
 
+## 🗂️ Milestone 2 — JUnit Testing
+
+### 📌 Topics Covered
+
+| Topic | Type | Description |
+|-------|------|-------------|
+| JUnit with Eclipse | Maven project | JUnit 5 setup, basic test creation & execution in Eclipse |
+| Assert Methods & Annotations | Maven project | `assertEquals`, `assertArrayEquals`, `@Test`, `@BeforeEach`, `@AfterEach` |
+| Test Suite | Maven project | Grouping tests with `@Suite`, `@SelectClasses`, running multiple test classes |
+
+---
+
+### 🏆 Mini Project — Student Grade Calculator
+
+**Files:** `Milestone_2/01_JUnit/Mini - Project/`
+
+A Maven-based project that calculates student grades with comprehensive JUnit 5 test coverage, demonstrating **test-driven development** principles.
+
+#### Package Structure
+```
+com.mile1
+├── model/       → Student.java, GradeCalculator.java
+├── exception/   → NullMarksArrayException, NullNameException, NullStudentException
+└── test/        → StudentGradeTest.java
+```
+
+#### Features
+- 🎓 Grade calculation based on student marks
+- 🧪 Custom exception handling for null inputs
+- ✅ JUnit 5 test cases for validation
+- 📦 Maven project structure with `pom.xml`
+
+#### How to Run
+```bash
+cd "Milestone_2/01_JUnit/Mini - Project"
+mvn test
+```
+
+---
+
+## 🗂️ Milestone 2 — Multithreading
+
+### 📌 Topics Covered
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| Thread Creation | `RandomColour.java`, `ThreadNames.java` | Creating threads by extending `Thread`, overriding `run()` |
+| Thread Control & Priorities | `DelayThread.java`, `EvenOddThread.java`, `ThreadPriorityDemo.java` | `sleep()`, `setPriority()`, `MIN_PRIORITY` / `MAX_PRIORITY`, synchronized output |
+
+---
+
+### 🏆 Mini Project — Hare & Tortoise Race Simulation
+
+**File:** `Milestone_2/02_Multithreading I II/Mini Project/HareTortoiseRace.java`
+
+A multithreaded simulation of the classic Hare and Tortoise race, demonstrating **thread creation**, **priority management**, and **volatile shared state**.
+
+#### Features
+- 🐇 Hare thread with `MAX_PRIORITY` — sleeps after 60 meters
+- 🐢 Tortoise thread with `MIN_PRIORITY` — steady progress
+- 🏁 Race ends when either reaches 100 meters
+- ⚡ Uses `volatile` boolean for thread-safe race completion
+
+#### How to Run
+```bash
+cd "Milestone_2/02_Multithreading I II/Mini Project"
+javac HareTortoiseRace.java
+java HareTortoiseRace
+```
+
+#### Sample Output
+```
+Race Started...
+
+Hare ran 1 meters
+Tortoise ran 1 meters
+...
+Hare is sleeping for 1000 milliseconds...
+Tortoise ran 61 meters
+...
+Tortoise wins the race!
+```
+
+---
+
+## 🗂️ Milestone 2 — RDBMS, SQL & JDBC
+
+### 📌 Topics Covered
+
+#### SQL Topics
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| DDL | `1.sql` – `3.sql` | `CREATE TABLE`, `ALTER TABLE`, `DROP TABLE` |
+| DML | `1.sql` – `9.sql` | `INSERT`, `UPDATE`, `DELETE` operations |
+| SELECT Statement | `1.sql` – `4.sql` | Basic `SELECT`, column aliases, expressions |
+| Restricting & Sorting Data | `1.sql` – `14.sql` | `WHERE`, `ORDER BY`, `BETWEEN`, `LIKE`, `IN`, `AND/OR` |
+
+#### JDBC Topics
+
+| Topic | Files | Description |
+|-------|-------|-------------|
+| Establishing Connection | `Solution1.java` – `Solution2.java` | JDBC `DriverManager`, `Connection` setup with Oracle |
+| Executing Query & Processing Results | `Solution1.java` – `Solution2.java` | `Statement`, `ResultSet`, query execution |
+| PreparedStatement & MetaData | `1.java` – `5.java` | Parameterized queries, `DatabaseMetaData`, `ResultSetMetaData` |
+| CallableStatement & Transactions | `CalculateNetSalary.sql`, `EmployeeNetSalary.java` | Stored procedures, transaction management |
+
+---
+
+### 🏆 Mini Project — Basic JDBC Operations
+
+**Files:** `Milestone_2/03_RDBMS  SQL  JDBC/Mini project/`
+
+A comprehensive JDBC project with **11 scenarios** demonstrating real-world database operations against an Oracle `UserDetails` table.
+
+#### Project Structure
+```
+Mini project/
+├── sql/
+│   └── create_table.sql       ← DDL + seed data (run first)
+└── src/com/wipro/jdbc/
+    ├── DBConnection.java      ← JDBC connection utility
+    ├── UserBean.java          ← POJO entity
+    └── Scenario1–11.java      ← Individual CRUD scenarios
+```
+
+#### Scenario Summary
+
+| # | Method | Operation |
+|---|--------|-----------|
+| 1 | `getUserType(userID)` | SELECT UserType by ID |
+| 2 | `getIncorrectAttempts(userID)` | SELECT & classify login attempts |
+| 3 | `changeUserType(userID)` | UPDATE UserType to Admin |
+| 4 | `getLockStatus()` | COUNT unlocked accounts |
+| 5 | `changeName(id, name)` | UPDATE Name by ID |
+| 6 | `changePassword(password)` | UPDATE Password for all Admins |
+| 7 | `addUser_1(bean)` | INSERT new user record |
+| 8 | `addUser_2(bean)` | Conditional INSERT (if unlocked) |
+| 9 | `getUsers(userType)` | SELECT users by type into `ArrayList` |
+| 10 | `storeAllRecords()` | SELECT all records into `ArrayList` |
+| 11 | `getNames()` | SELECT all names into `String[]` |
+
+#### How to Run
+```bash
+# 1. Set up database
+sqlplus system/manager@localhost:1521/xe @sql/create_table.sql
+
+# 2. Compile
+javac -cp .;ojdbc8.jar src/com/wipro/jdbc/*.java -d out/
+
+# 3. Run any scenario
+java -cp out;ojdbc8.jar com.wipro.jdbc.Scenario1
+```
+
+---
+
 ## 🛠️ Prerequisites
 
 - **Java JDK 17+** (uses switch expressions with arrow syntax, records, text blocks)
+- **Apache Maven 3.6+** (for JUnit projects in Milestone 2)
+- **Oracle Database** (XE or higher — for JDBC projects)
+- **Oracle JDBC Driver** (`ojdbc8.jar`) on the classpath
 - Any IDE (IntelliJ IDEA, Eclipse, VS Code) or terminal
 
 ---
@@ -362,7 +556,25 @@ A set of mini-programs demonstrating real-world use of Collections, Streams, and
   - [x] Stream API
   - [x] Date & Time API
   - [x] Mini Projects — Collections Showcase
-- [ ] Milestone 2 *(Coming Soon)*
+- [x] **Milestone 2 — JUnit Testing**
+  - [x] JUnit with Eclipse
+  - [x] Assert Methods & Annotations
+  - [x] Test Suite
+  - [x] Mini Project — Student Grade Calculator
+- [x] **Milestone 2 — Multithreading**
+  - [x] Thread Creation
+  - [x] Thread Control & Priorities
+  - [x] Mini Project — Hare & Tortoise Race Simulation
+- [x] **Milestone 2 — RDBMS, SQL & JDBC**
+  - [x] DDL
+  - [x] DML
+  - [x] SELECT Statements
+  - [x] Restricting & Sorting Data
+  - [x] Establishing Connection
+  - [x] Executing Query & Processing Results
+  - [x] PreparedStatement & MetaData
+  - [x] CallableStatement & Transactions
+  - [x] Mini Project — Basic JDBC Operations
 - [ ] Milestone 3 *(Coming Soon)*
 
 ---
